@@ -1,0 +1,218 @@
+{
+  "incidents": [
+    {
+      "id": "inc-demo-001",
+      "alert": {
+        "id": "demo-001",
+        "source": "prometheus",
+        "severity": "high",
+        "message": "High CPU usage detected on web-server-01",
+        "timestamp": "2026-02-22T14:55:27.303013",
+        "metadata": {
+          "service": "web-api",
+          "instance": "web-server-01",
+          "namespace": "production"
+        },
+        "metrics": {
+          "cpu_usage": 85.2,
+          "memory_usage": 67.8,
+          "request_rate": 1250.5
+        },
+        "logs": [
+          "ERROR: Database connection timeout",
+          "WARN: Slow query detected: SELECT * FROM users WHERE id = 12345",
+          "ERROR: Failed to process request: Connection pool exhausted"
+        ]
+      },
+      "root_cause": "Database connection pool exhaustion",
+      "confidence": 0.85,
+      "risk_score": 0.7,
+      "status": "resolved",
+      "created_at": "2026-02-22T14:55:27.306699",
+      "resolved_at": "2026-02-22T14:55:27.306721"
+    },
+    {
+      "id": "inc-demo-001",
+      "alert": {
+        "id": "demo-001",
+        "source": "prometheus",
+        "severity": "high",
+        "message": "High CPU usage detected on web-server-01",
+        "timestamp": "2026-02-22T14:55:31.379679",
+        "metadata": {
+          "service": "web-api",
+          "instance": "web-server-01",
+          "namespace": "production"
+        },
+        "metrics": {
+          "cpu_usage": 85.2,
+          "memory_usage": 67.8,
+          "request_rate": 1250.5
+        },
+        "logs": [
+          "ERROR: Database connection timeout",
+          "WARN: Slow query detected: SELECT * FROM users WHERE id = 12345",
+          "ERROR: Failed to process request: Connection pool exhausted"
+        ]
+      },
+      "root_cause": "Database connection pool exhaustion",
+      "confidence": 0.85,
+      "risk_score": 0.7,
+      "status": "resolved",
+      "created_at": "2026-02-22T14:55:31.379798",
+      "resolved_at": "2026-02-22T14:55:31.379812"
+    },
+    {
+      "id": "inc-demo-001",
+      "alert": {
+        "id": "demo-001",
+        "source": "prometheus",
+        "severity": "high",
+        "message": "High CPU usage detected on web-server-01",
+        "timestamp": "2026-02-22T14:56:19.799717",
+        "metadata": {
+          "service": "web-api",
+          "instance": "web-server-01",
+          "namespace": "production"
+        },
+        "metrics": {
+          "cpu_usage": 85.2,
+          "memory_usage": 67.8,
+          "request_rate": 1250.5
+        },
+        "logs": [
+          "ERROR: Database connection timeout",
+          "WARN: Slow query detected: SELECT * FROM users WHERE id = 12345",
+          "ERROR: Failed to process request: Connection pool exhausted"
+        ]
+      },
+      "root_cause": "Database connection pool exhaustion",
+      "confidence": 0.85,
+      "risk_score": 0.7,
+      "status": "resolved",
+      "created_at": "2026-02-22T14:56:19.799837",
+      "resolved_at": "2026-02-22T14:56:19.799851"
+    }
+  ],
+  "solutions": {
+    "inc-demo-001": {
+      "recommended_actions": [
+        "Increase database connection pool size",
+        "Restart affected API instances",
+        "Monitor system metrics for 5 minutes"
+      ],
+      "executed_actions": [
+        "\u2713 Increase database connection pool size",
+        "\u2713 Restart affected API instances",
+        "\u2713 Monitor system metrics for 5 minutes"
+      ],
+      "successful_actions": [
+        "\u2713 Increase database connection pool size",
+        "\u2713 Restart affected API instances",
+        "\u2713 Monitor system metrics for 5 minutes"
+      ],
+      "solution_summary": "Resolved database connection pool exhaustion by increasing pool size and restarting services",
+      "effectiveness": 1.0,
+      "lessons_learned": [
+        "Database connection pool sizing is critical for high traffic",
+        "Monitoring connection pool health can prevent incidents"
+      ],
+      "tags": [
+        "prometheus",
+        "web-api",
+        "database"
+      ]
+    }
+  },
+  "patterns": {
+    "high": {
+      "count": 3,
+      "solutions": [
+        {
+          "incident_id": "inc-demo-001",
+          "solution": "Resolved database connection pool exhaustion by increasing pool size and restarting services",
+          "success": true
+        },
+        {
+          "incident_id": "inc-demo-001",
+          "solution": "Resolved database connection pool exhaustion by increasing pool size and restarting services",
+          "success": true
+        },
+        {
+          "incident_id": "inc-demo-001",
+          "solution": "Resolved database connection pool exhaustion by increasing pool size and restarting services",
+          "success": true
+        }
+      ],
+      "avg_confidence": 0.0,
+      "success_rate": 1.0
+    },
+    "usage": {
+      "count": 3,
+      "solutions": [
+        {
+          "incident_id": "inc-demo-001",
+          "solution": "Resolved database connection pool exhaustion by increasing pool size and restarting services",
+          "success": true
+        },
+        {
+          "incident_id": "inc-demo-001",
+          "solution": "Resolved database connection pool exhaustion by increasing pool size and restarting services",
+          "success": true
+        },
+        {
+          "incident_id": "inc-demo-001",
+          "solution": "Resolved database connection pool exhaustion by increasing pool size and restarting services",
+          "success": true
+        }
+      ],
+      "avg_confidence": 0.0,
+      "success_rate": 1.0
+    },
+    "detected": {
+      "count": 3,
+      "solutions": [
+        {
+          "incident_id": "inc-demo-001",
+          "solution": "Resolved database connection pool exhaustion by increasing pool size and restarting services",
+          "success": true
+        },
+        {
+          "incident_id": "inc-demo-001",
+          "solution": "Resolved database connection pool exhaustion by increasing pool size and restarting services",
+          "success": true
+        },
+        {
+          "incident_id": "inc-demo-001",
+          "solution": "Resolved database connection pool exhaustion by increasing pool size and restarting services",
+          "success": true
+        }
+      ],
+      "avg_confidence": 0.0,
+      "success_rate": 1.0
+    },
+    "web-server-01": {
+      "count": 3,
+      "solutions": [
+        {
+          "incident_id": "inc-demo-001",
+          "solution": "Resolved database connection pool exhaustion by increasing pool size and restarting services",
+          "success": true
+        },
+        {
+          "incident_id": "inc-demo-001",
+          "solution": "Resolved database connection pool exhaustion by increasing pool size and restarting services",
+          "success": true
+        },
+        {
+          "incident_id": "inc-demo-001",
+          "solution": "Resolved database connection pool exhaustion by increasing pool size and restarting services",
+          "success": true
+        }
+      ],
+      "avg_confidence": 0.0,
+      "success_rate": 1.0
+    }
+  },
+  "last_updated": "2026-02-22T14:56:19.799869"
+}

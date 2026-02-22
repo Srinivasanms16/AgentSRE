@@ -1,0 +1,1578 @@
+{
+  "incidents": [
+    {
+      "id": "inc-1",
+      "alert": {
+        "id": "cpu-001",
+        "source": "prometheus",
+        "severity": "critical",
+        "message": "CRITICAL: High CPU usage on web-server-01 - Database connections failing",
+        "timestamp": "2026-02-22T15:23:10.640123",
+        "metadata": {
+          "service": "web-api"
+        },
+        "metrics": {
+          "cpu_usage": 95.2,
+          "db_connections": 98.0
+        },
+        "logs": [
+          "ERROR: Database connection pool exhausted",
+          "WARN: CPU at 95%"
+        ]
+      },
+      "root_cause": "Database connection pool exhaustion due to high traffic",
+      "confidence": 0.85,
+      "risk_score": 0.6,
+      "status": "resolved",
+      "created_at": "2026-02-22T15:23:10.641499",
+      "resolved_at": "2026-02-22T15:23:10.641518",
+      "extracted_keywords": [
+        "critical",
+        "high",
+        "cpu",
+        "usage",
+        "web",
+        "server",
+        "database",
+        "connections",
+        "failing"
+      ],
+      "incident_type": "cpu",
+      "complexity_score": 1.0
+    },
+    {
+      "id": "inc-1",
+      "alert": {
+        "id": "cpu-001",
+        "source": "prometheus",
+        "severity": "critical",
+        "message": "CRITICAL: High CPU usage on web-server-01 - Database connections failing",
+        "timestamp": "2026-02-22T15:23:25.155662",
+        "metadata": {
+          "service": "web-api"
+        },
+        "metrics": {
+          "cpu_usage": 95.2,
+          "db_connections": 98.0
+        },
+        "logs": [
+          "ERROR: Database connection pool exhausted",
+          "WARN: CPU at 95%"
+        ]
+      },
+      "root_cause": "Database connection pool exhaustion due to high traffic",
+      "confidence": 0.85,
+      "risk_score": 0.6,
+      "status": "resolved",
+      "created_at": "2026-02-22T15:23:25.155778",
+      "resolved_at": "2026-02-22T15:23:25.155793",
+      "extracted_keywords": [
+        "critical",
+        "high",
+        "cpu",
+        "usage",
+        "web",
+        "server",
+        "database",
+        "connections",
+        "failing"
+      ],
+      "incident_type": "cpu",
+      "complexity_score": 1.0
+    },
+    {
+      "id": "inc-1",
+      "alert": {
+        "id": "cpu-001",
+        "source": "prometheus",
+        "severity": "critical",
+        "message": "CRITICAL: High CPU usage on web-server-01 - Database connections failing",
+        "timestamp": "2026-02-22T15:23:34.123514",
+        "metadata": {
+          "service": "web-api"
+        },
+        "metrics": {
+          "cpu_usage": 95.2,
+          "db_connections": 98.0
+        },
+        "logs": [
+          "ERROR: Database connection pool exhausted",
+          "WARN: CPU at 95%"
+        ]
+      },
+      "root_cause": "Database connection pool exhaustion due to high traffic",
+      "confidence": 0.85,
+      "risk_score": 0.6,
+      "status": "resolved",
+      "created_at": "2026-02-22T15:23:34.123648",
+      "resolved_at": "2026-02-22T15:23:34.123662",
+      "extracted_keywords": [
+        "critical",
+        "high",
+        "cpu",
+        "usage",
+        "web",
+        "server",
+        "database",
+        "connections",
+        "failing"
+      ],
+      "incident_type": "cpu",
+      "complexity_score": 1.0
+    },
+    {
+      "id": "inc-1",
+      "alert": {
+        "id": "cpu-001",
+        "source": "prometheus",
+        "severity": "critical",
+        "message": "CRITICAL: High CPU usage on web-server-01 - Database connections failing",
+        "timestamp": "2026-02-22T15:23:44.338029",
+        "metadata": {
+          "service": "web-api"
+        },
+        "metrics": {
+          "cpu_usage": 95.2,
+          "db_connections": 98.0
+        },
+        "logs": [
+          "ERROR: Database connection pool exhausted",
+          "WARN: CPU at 95%"
+        ]
+      },
+      "root_cause": "Database connection pool exhaustion due to high traffic",
+      "confidence": 0.85,
+      "risk_score": 0.6,
+      "status": "resolved",
+      "created_at": "2026-02-22T15:23:44.338147",
+      "resolved_at": "2026-02-22T15:23:44.338161",
+      "extracted_keywords": [
+        "critical",
+        "high",
+        "cpu",
+        "usage",
+        "web",
+        "server",
+        "database",
+        "connections",
+        "failing"
+      ],
+      "incident_type": "cpu",
+      "complexity_score": 1.0
+    },
+    {
+      "id": "inc-2",
+      "alert": {
+        "id": "mem-002",
+        "source": "prometheus",
+        "severity": "high",
+        "message": "HIGH: Memory usage detected on api-service - Out of memory errors",
+        "timestamp": "2026-02-22T15:23:44.338075",
+        "metadata": {
+          "service": "api-service"
+        },
+        "metrics": {
+          "memory_usage": 89.5,
+          "oom_errors": 3.0
+        },
+        "logs": [
+          "ERROR: Out of memory",
+          "WARN: Memory usage at 89%"
+        ]
+      },
+      "root_cause": "Memory leak in api-service causing OOM errors",
+      "confidence": 0.85,
+      "risk_score": 0.6,
+      "status": "resolved",
+      "created_at": "2026-02-22T15:23:44.340125",
+      "resolved_at": "2026-02-22T15:23:44.340139",
+      "extracted_keywords": [
+        "high",
+        "memory",
+        "usage",
+        "detected",
+        "api",
+        "service",
+        "memory",
+        "errors"
+      ],
+      "incident_type": "memory",
+      "complexity_score": 1.0
+    },
+    {
+      "id": "inc-3",
+      "alert": {
+        "id": "db-003",
+        "source": "prometheus",
+        "severity": "critical",
+        "message": "CRITICAL: Database connection pool exhausted on order-service",
+        "timestamp": "2026-02-22T15:23:44.338084",
+        "metadata": {
+          "service": "order-service"
+        },
+        "metrics": {
+          "db_connections": 100.0,
+          "response_time": 5000.0
+        },
+        "logs": [
+          "ERROR: Connection pool full",
+          "CRITICAL: Database timeouts"
+        ]
+      },
+      "root_cause": "Insufficient database connections for order-service load",
+      "confidence": 0.85,
+      "risk_score": 0.6,
+      "status": "resolved",
+      "created_at": "2026-02-22T15:23:44.342215",
+      "resolved_at": "2026-02-22T15:23:44.342228",
+      "extracted_keywords": [
+        "critical",
+        "database",
+        "connection",
+        "pool",
+        "exhausted",
+        "order",
+        "service"
+      ],
+      "incident_type": "database",
+      "complexity_score": 1.0
+    },
+    {
+      "id": "inc-4",
+      "alert": {
+        "id": "cpu-004",
+        "source": "prometheus",
+        "severity": "medium",
+        "message": "Medium CPU usage on web-server-02 - Database queries slow",
+        "timestamp": "2026-02-22T15:23:44.338088",
+        "metadata": {
+          "service": "web-api"
+        },
+        "metrics": {
+          "cpu_usage": 75.0,
+          "query_time": 2000.0
+        },
+        "logs": [
+          "WARN: CPU at 75%",
+          "INFO: Slow database queries detected"
+        ]
+      },
+      "root_cause": "Inefficient database queries causing high CPU",
+      "confidence": 0.85,
+      "risk_score": 0.6,
+      "status": "resolved",
+      "created_at": "2026-02-22T15:23:44.346710",
+      "resolved_at": "2026-02-22T15:23:44.346757",
+      "extracted_keywords": [
+        "medium",
+        "cpu",
+        "usage",
+        "web",
+        "server",
+        "database",
+        "queries",
+        "slow"
+      ],
+      "incident_type": "cpu",
+      "complexity_score": 0.8200000000000001
+    }
+  ],
+  "solutions": {
+    "inc-1": {
+      "recommended_actions": [
+        "Analyze metrics",
+        "Check service health",
+        "Apply fix"
+      ],
+      "executed_actions": [
+        "\u2713 Increased database connection pool size from 100 to 200",
+        "\u2713 Restarted web-server-01",
+        "\u2713 Verified database connectivity"
+      ],
+      "successful_actions": [
+        "\u2713 Increased database connection pool size from 100 to 200",
+        "\u2713 Restarted web-server-01",
+        "\u2713 Verified database connectivity"
+      ],
+      "solution_summary": "Resolved Database connection pool exhaustion due to high traffic",
+      "effectiveness": {
+        "success_rate": 1.0,
+        "confidence_score": 0.85,
+        "resolution_time": 0.0,
+        "action_success_rate": 1.0,
+        "risk_mitigation": 0.4
+      },
+      "success_rate": 1.0,
+      "lessons_learned": [
+        "Monitor resource usage",
+        "Implement auto-scaling"
+      ],
+      "tags": [
+        "database",
+        "performance",
+        "automation"
+      ],
+      "automation_level": "mostly_manual",
+      "resolution_time_minutes": 2.3333333333333333e-07,
+      "cost_savings": {
+        "time_saved_minutes": 60.0,
+        "cost_saved_usd": 120.0,
+        "ai_calls_saved": 1
+      },
+      "reusable_patterns": [
+        "root_cause: Database connection pool exhaustion due to high traffic",
+        "action: \u2713 Increased database connection pool size from N to N",
+        "action: \u2713 Restarted SERVICE-N",
+        "action: \u2713 Verified database connectivity",
+        "solution_keywords: resolved database connection pool exhaustion"
+      ]
+    },
+    "inc-2": {
+      "recommended_actions": [
+        "Analyze metrics",
+        "Check service health",
+        "Apply fix"
+      ],
+      "executed_actions": [
+        "\u2713 Restarted api-service pod",
+        "\u2713 Increased memory limits from 2GB to 4GB",
+        "\u2713 Enabled memory monitoring alerts"
+      ],
+      "successful_actions": [
+        "\u2713 Restarted api-service pod",
+        "\u2713 Increased memory limits from 2GB to 4GB",
+        "\u2713 Enabled memory monitoring alerts"
+      ],
+      "solution_summary": "Resolved Memory leak in api-service causing OOM errors",
+      "effectiveness": {
+        "success_rate": 1.0,
+        "confidence_score": 0.85,
+        "resolution_time": 0.0,
+        "action_success_rate": 1.0,
+        "risk_mitigation": 0.4
+      },
+      "success_rate": 1.0,
+      "lessons_learned": [
+        "Monitor resource usage",
+        "Implement auto-scaling"
+      ],
+      "tags": [
+        "database",
+        "performance",
+        "automation"
+      ],
+      "automation_level": "mostly_manual",
+      "resolution_time_minutes": 2.3333333333333333e-07,
+      "cost_savings": {
+        "time_saved_minutes": 60.0,
+        "cost_saved_usd": 120.0,
+        "ai_calls_saved": 1
+      },
+      "reusable_patterns": [
+        "root_cause: Memory leak in api-service causing OOM errors",
+        "action: \u2713 Restarted SERVICE pod",
+        "action: \u2713 Increased memory limits from 2GB to 4GB",
+        "action: \u2713 Enabled memory monitoring alerts",
+        "solution_keywords: resolved memory leak api service"
+      ]
+    },
+    "inc-3": {
+      "recommended_actions": [
+        "Analyze metrics",
+        "Check service health",
+        "Apply fix"
+      ],
+      "executed_actions": [
+        "\u2713 Increased connection pool size to 150",
+        "\u2713 Added connection retry logic",
+        "\u2713 Load balanced database queries"
+      ],
+      "successful_actions": [
+        "\u2713 Increased connection pool size to 150",
+        "\u2713 Added connection retry logic",
+        "\u2713 Load balanced database queries"
+      ],
+      "solution_summary": "Resolved Insufficient database connections for order-service load",
+      "effectiveness": {
+        "success_rate": 1.0,
+        "confidence_score": 0.85,
+        "resolution_time": 0.0,
+        "action_success_rate": 1.0,
+        "risk_mitigation": 0.4
+      },
+      "success_rate": 1.0,
+      "lessons_learned": [
+        "Monitor resource usage",
+        "Implement auto-scaling"
+      ],
+      "tags": [
+        "database",
+        "performance",
+        "automation"
+      ],
+      "automation_level": "mostly_manual",
+      "resolution_time_minutes": 2.1666666666666665e-07,
+      "cost_savings": {
+        "time_saved_minutes": 60.0,
+        "cost_saved_usd": 120.0,
+        "ai_calls_saved": 1
+      },
+      "reusable_patterns": [
+        "root_cause: Insufficient database connections for order-service load",
+        "action: \u2713 Increased connection pool size to N",
+        "action: \u2713 Added connection retry logic",
+        "action: \u2713 Load balanced database queries",
+        "solution_keywords: resolved insufficient database connections order"
+      ]
+    },
+    "inc-4": {
+      "recommended_actions": [
+        "Analyze metrics",
+        "Check service health",
+        "Apply fix"
+      ],
+      "executed_actions": [
+        "\u2713 Optimized slow database queries",
+        "\u2713 Added query indexes",
+        "\u2713 Implemented query caching"
+      ],
+      "successful_actions": [
+        "\u2713 Optimized slow database queries",
+        "\u2713 Added query indexes",
+        "\u2713 Implemented query caching"
+      ],
+      "solution_summary": "Resolved Inefficient database queries causing high CPU",
+      "effectiveness": {
+        "success_rate": 1.0,
+        "confidence_score": 0.85,
+        "resolution_time": 0.0,
+        "action_success_rate": 1.0,
+        "risk_mitigation": 0.4
+      },
+      "success_rate": 1.0,
+      "lessons_learned": [
+        "Monitor resource usage",
+        "Implement auto-scaling"
+      ],
+      "tags": [
+        "database",
+        "performance",
+        "automation"
+      ],
+      "automation_level": "mostly_manual",
+      "resolution_time_minutes": 7.833333333333333e-07,
+      "cost_savings": {
+        "time_saved_minutes": 60.0,
+        "cost_saved_usd": 120.0,
+        "ai_calls_saved": 1
+      },
+      "reusable_patterns": [
+        "root_cause: Inefficient database queries causing high CPU",
+        "action: \u2713 Optimized slow database queries",
+        "action: \u2713 Added query indexes",
+        "action: \u2713 Implemented query caching",
+        "solution_keywords: resolved inefficient database queries causing"
+      ]
+    }
+  },
+  "patterns": {
+    "critical": {
+      "count": 5,
+      "incidents": [
+        "inc-1",
+        "inc-1",
+        "inc-1",
+        "inc-1",
+        "inc-3"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 3.85e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 3.55e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 3.85e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 3.6e-06
+        },
+        {
+          "incident_id": "inc-3",
+          "solution": "Resolved Insufficient database connections for order-service load",
+          "success": true,
+          "resolution_time": 1.6833333333333335e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 3.3066666666666666e-06,
+      "incident_types": {
+        "cpu": 4,
+        "database": 1
+      },
+      "contexts": [
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "order-service",
+          "source": "prometheus",
+          "severity": "critical"
+        }
+      ]
+    },
+    "high": {
+      "count": 5,
+      "incidents": [
+        "inc-1",
+        "inc-1",
+        "inc-1",
+        "inc-1",
+        "inc-2"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.033333333333333e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 3.7e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.016666666666667e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 3.7833333333333333e-06
+        },
+        {
+          "incident_id": "inc-2",
+          "solution": "Resolved Memory leak in api-service causing OOM errors",
+          "success": true,
+          "resolution_time": 1.6666666666666667e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 3.44e-06,
+      "incident_types": {
+        "cpu": 4,
+        "memory": 1
+      },
+      "contexts": [
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "api-service",
+          "source": "prometheus",
+          "severity": "high"
+        }
+      ]
+    },
+    "cpu": {
+      "count": 5,
+      "incidents": [
+        "inc-1",
+        "inc-1",
+        "inc-1",
+        "inc-1",
+        "inc-4"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.15e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 3.816666666666667e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.133333333333333e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 3.9e-06
+        },
+        {
+          "incident_id": "inc-4",
+          "solution": "Resolved Inefficient database queries causing high CPU",
+          "success": true,
+          "resolution_time": 6.633333333333334e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 4.526666666666667e-06,
+      "incident_types": {
+        "cpu": 5
+      },
+      "contexts": [
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "medium"
+        }
+      ]
+    },
+    "usage": {
+      "count": 6,
+      "incidents": [
+        "inc-1",
+        "inc-1",
+        "inc-1",
+        "inc-1",
+        "inc-2",
+        "inc-4"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.266666666666667e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 3.883333333333333e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.2e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 3.966666666666667e-06
+        },
+        {
+          "incident_id": "inc-2",
+          "solution": "Resolved Memory leak in api-service causing OOM errors",
+          "success": true,
+          "resolution_time": 1.8666666666666667e-06
+        },
+        {
+          "incident_id": "inc-4",
+          "solution": "Resolved Inefficient database queries causing high CPU",
+          "success": true,
+          "resolution_time": 7.083333333333333e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 4.211111111111111e-06,
+      "incident_types": {
+        "cpu": 5,
+        "memory": 1
+      },
+      "contexts": [
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "api-service",
+          "source": "prometheus",
+          "severity": "high"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "medium"
+        }
+      ]
+    },
+    "web": {
+      "count": 5,
+      "incidents": [
+        "inc-1",
+        "inc-1",
+        "inc-1",
+        "inc-1",
+        "inc-4"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.35e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 3.966666666666667e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.25e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.033333333333333e-06
+        },
+        {
+          "incident_id": "inc-4",
+          "solution": "Resolved Inefficient database queries causing high CPU",
+          "success": true,
+          "resolution_time": 7.483333333333333e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 4.8166666666666666e-06,
+      "incident_types": {
+        "cpu": 5
+      },
+      "contexts": [
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "medium"
+        }
+      ]
+    },
+    "server": {
+      "count": 5,
+      "incidents": [
+        "inc-1",
+        "inc-1",
+        "inc-1",
+        "inc-1",
+        "inc-4"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.433333333333334e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.016666666666667e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.316666666666667e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.1000000000000006e-06
+        },
+        {
+          "incident_id": "inc-4",
+          "solution": "Resolved Inefficient database queries causing high CPU",
+          "success": true,
+          "resolution_time": 7.833333333333333e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 4.94e-06,
+      "incident_types": {
+        "cpu": 5
+      },
+      "contexts": [
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "medium"
+        }
+      ]
+    },
+    "database": {
+      "count": 6,
+      "incidents": [
+        "inc-1",
+        "inc-1",
+        "inc-1",
+        "inc-1",
+        "inc-3",
+        "inc-4"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.5e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.083333333333333e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.3666666666666675e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.15e-06
+        },
+        {
+          "incident_id": "inc-3",
+          "solution": "Resolved Insufficient database connections for order-service load",
+          "success": true,
+          "resolution_time": 1.8e-06
+        },
+        {
+          "incident_id": "inc-4",
+          "solution": "Resolved Inefficient database queries causing high CPU",
+          "success": true,
+          "resolution_time": 8.15e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 4.508333333333333e-06,
+      "incident_types": {
+        "cpu": 5,
+        "database": 1
+      },
+      "contexts": [
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "order-service",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "medium"
+        }
+      ]
+    },
+    "connections": {
+      "count": 4,
+      "incidents": [
+        "inc-1",
+        "inc-1",
+        "inc-1",
+        "inc-1"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.5500000000000005e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.133333333333333e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.416666666666666e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.2e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 4.325e-06,
+      "incident_types": {
+        "cpu": 4
+      },
+      "contexts": [
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        }
+      ]
+    },
+    "failing": {
+      "count": 4,
+      "incidents": [
+        "inc-1",
+        "inc-1",
+        "inc-1",
+        "inc-1"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.6e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.183333333333333e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.4666666666666665e-06
+        },
+        {
+          "incident_id": "inc-1",
+          "solution": "Resolved Database connection pool exhaustion due to high traffic",
+          "success": true,
+          "resolution_time": 4.25e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 4.375e-06,
+      "incident_types": {
+        "cpu": 4
+      },
+      "contexts": [
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        },
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "critical"
+        }
+      ]
+    },
+    "memory": {
+      "count": 2,
+      "incidents": [
+        "inc-2",
+        "inc-2"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-2",
+          "solution": "Resolved Memory leak in api-service causing OOM errors",
+          "success": true,
+          "resolution_time": 1.7833333333333333e-06
+        },
+        {
+          "incident_id": "inc-2",
+          "solution": "Resolved Memory leak in api-service causing OOM errors",
+          "success": true,
+          "resolution_time": 2.1499999999999997e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 1.9666666666666668e-06,
+      "incident_types": {
+        "memory": 2
+      },
+      "contexts": [
+        {
+          "service": "api-service",
+          "source": "prometheus",
+          "severity": "high"
+        },
+        {
+          "service": "api-service",
+          "source": "prometheus",
+          "severity": "high"
+        }
+      ]
+    },
+    "detected": {
+      "count": 1,
+      "incidents": [
+        "inc-2"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-2",
+          "solution": "Resolved Memory leak in api-service causing OOM errors",
+          "success": true,
+          "resolution_time": 1.95e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 1.95e-06,
+      "incident_types": {
+        "memory": 1
+      },
+      "contexts": [
+        {
+          "service": "api-service",
+          "source": "prometheus",
+          "severity": "high"
+        }
+      ]
+    },
+    "api": {
+      "count": 1,
+      "incidents": [
+        "inc-2"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-2",
+          "solution": "Resolved Memory leak in api-service causing OOM errors",
+          "success": true,
+          "resolution_time": 2.0333333333333335e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 2.0333333333333335e-06,
+      "incident_types": {
+        "memory": 1
+      },
+      "contexts": [
+        {
+          "service": "api-service",
+          "source": "prometheus",
+          "severity": "high"
+        }
+      ]
+    },
+    "service": {
+      "count": 2,
+      "incidents": [
+        "inc-2",
+        "inc-3"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-2",
+          "solution": "Resolved Memory leak in api-service causing OOM errors",
+          "success": true,
+          "resolution_time": 2.1e-06
+        },
+        {
+          "incident_id": "inc-3",
+          "solution": "Resolved Insufficient database connections for order-service load",
+          "success": true,
+          "resolution_time": 2.1499999999999997e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 2.125e-06,
+      "incident_types": {
+        "memory": 1,
+        "database": 1
+      },
+      "contexts": [
+        {
+          "service": "api-service",
+          "source": "prometheus",
+          "severity": "high"
+        },
+        {
+          "service": "order-service",
+          "source": "prometheus",
+          "severity": "critical"
+        }
+      ]
+    },
+    "errors": {
+      "count": 1,
+      "incidents": [
+        "inc-2"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-2",
+          "solution": "Resolved Memory leak in api-service causing OOM errors",
+          "success": true,
+          "resolution_time": 2.216666666666667e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 2.216666666666667e-06,
+      "incident_types": {
+        "memory": 1
+      },
+      "contexts": [
+        {
+          "service": "api-service",
+          "source": "prometheus",
+          "severity": "high"
+        }
+      ]
+    },
+    "connection": {
+      "count": 1,
+      "incidents": [
+        "inc-3"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-3",
+          "solution": "Resolved Insufficient database connections for order-service load",
+          "success": true,
+          "resolution_time": 1.9e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 1.9e-06,
+      "incident_types": {
+        "database": 1
+      },
+      "contexts": [
+        {
+          "service": "order-service",
+          "source": "prometheus",
+          "severity": "critical"
+        }
+      ]
+    },
+    "pool": {
+      "count": 1,
+      "incidents": [
+        "inc-3"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-3",
+          "solution": "Resolved Insufficient database connections for order-service load",
+          "success": true,
+          "resolution_time": 1.9666666666666668e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 1.9666666666666668e-06,
+      "incident_types": {
+        "database": 1
+      },
+      "contexts": [
+        {
+          "service": "order-service",
+          "source": "prometheus",
+          "severity": "critical"
+        }
+      ]
+    },
+    "exhausted": {
+      "count": 1,
+      "incidents": [
+        "inc-3"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-3",
+          "solution": "Resolved Insufficient database connections for order-service load",
+          "success": true,
+          "resolution_time": 2.0333333333333335e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 2.0333333333333335e-06,
+      "incident_types": {
+        "database": 1
+      },
+      "contexts": [
+        {
+          "service": "order-service",
+          "source": "prometheus",
+          "severity": "critical"
+        }
+      ]
+    },
+    "order": {
+      "count": 1,
+      "incidents": [
+        "inc-3"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-3",
+          "solution": "Resolved Insufficient database connections for order-service load",
+          "success": true,
+          "resolution_time": 2.0833333333333334e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 2.0833333333333334e-06,
+      "incident_types": {
+        "database": 1
+      },
+      "contexts": [
+        {
+          "service": "order-service",
+          "source": "prometheus",
+          "severity": "critical"
+        }
+      ]
+    },
+    "medium": {
+      "count": 1,
+      "incidents": [
+        "inc-4"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-4",
+          "solution": "Resolved Inefficient database queries causing high CPU",
+          "success": true,
+          "resolution_time": 6.116666666666666e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 6.116666666666666e-06,
+      "incident_types": {
+        "cpu": 1
+      },
+      "contexts": [
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "medium"
+        }
+      ]
+    },
+    "queries": {
+      "count": 1,
+      "incidents": [
+        "inc-4"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-4",
+          "solution": "Resolved Inefficient database queries causing high CPU",
+          "success": true,
+          "resolution_time": 8.5e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 8.5e-06,
+      "incident_types": {
+        "cpu": 1
+      },
+      "contexts": [
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "medium"
+        }
+      ]
+    },
+    "slow": {
+      "count": 1,
+      "incidents": [
+        "inc-4"
+      ],
+      "solutions": [
+        {
+          "incident_id": "inc-4",
+          "solution": "Resolved Inefficient database queries causing high CPU",
+          "success": true,
+          "resolution_time": 8.816666666666666e-06
+        }
+      ],
+      "success_rate": 1.0,
+      "avg_resolution_time": 8.816666666666666e-06,
+      "incident_types": {
+        "cpu": 1
+      },
+      "contexts": [
+        {
+          "service": "web-api",
+          "source": "prometheus",
+          "severity": "medium"
+        }
+      ]
+    }
+  },
+  "solution_effectiveness": {
+    "inc-1": {
+      "success_rate": 1.0,
+      "confidence_score": 0.85,
+      "resolution_time": 0.0,
+      "user_satisfaction": 0.0,
+      "last_used": "2026-02-22T15:23:44.338342",
+      "usage_count": 0,
+      "success_count": 0
+    },
+    "inc-2": {
+      "success_rate": 1.0,
+      "confidence_score": 0.85,
+      "resolution_time": 0.0,
+      "user_satisfaction": 0.0,
+      "last_used": "2026-02-22T15:23:44.340207",
+      "usage_count": 0,
+      "success_count": 0
+    },
+    "inc-3": {
+      "success_rate": 1.0,
+      "confidence_score": 0.85,
+      "resolution_time": 0.0,
+      "user_satisfaction": 0.0,
+      "last_used": "2026-02-22T15:23:44.342299",
+      "usage_count": 0,
+      "success_count": 0
+    },
+    "inc-4": {
+      "success_rate": 1.0,
+      "confidence_score": 0.85,
+      "resolution_time": 0.0,
+      "user_satisfaction": 0.0,
+      "last_used": "2026-02-22T15:23:44.347005",
+      "usage_count": 0,
+      "success_count": 0
+    }
+  },
+  "incident_clusters": {
+    "cpu_web-api_AlertSeverity.CRITICAL": {
+      "incidents": [
+        "inc-1",
+        "inc-1",
+        "inc-1",
+        "inc-1"
+      ],
+      "common_patterns": [],
+      "best_solutions": [],
+      "success_rate": 1.0,
+      "avg_resolution_time": 0.0,
+      "last_updated": "2026-02-22T15:23:44.338416"
+    },
+    "memory_api-service_AlertSeverity.HIGH": {
+      "incidents": [
+        "inc-2"
+      ],
+      "common_patterns": [],
+      "best_solutions": [],
+      "success_rate": 1.0,
+      "avg_resolution_time": 0.0,
+      "last_updated": "2026-02-22T15:23:44.340273"
+    },
+    "database_order-service_AlertSeverity.CRITICAL": {
+      "incidents": [
+        "inc-3"
+      ],
+      "common_patterns": [],
+      "best_solutions": [],
+      "success_rate": 1.0,
+      "avg_resolution_time": 0.0,
+      "last_updated": "2026-02-22T15:23:44.342359"
+    },
+    "cpu_web-api_AlertSeverity.MEDIUM": {
+      "incidents": [
+        "inc-4"
+      ],
+      "common_patterns": [],
+      "best_solutions": [],
+      "success_rate": 1.0,
+      "avg_resolution_time": 0.0,
+      "last_updated": "2026-02-22T15:23:44.347300"
+    }
+  },
+  "learning_metrics": {
+    "total_incidents_processed": 7,
+    "successful_automations": 7,
+    "ai_analyses_avoided": 7,
+    "avg_resolution_time": 3.238095238095238e-07,
+    "knowledge_base_hits": 1
+  },
+  "last_updated": "2026-02-22T15:23:44.347354"
+}

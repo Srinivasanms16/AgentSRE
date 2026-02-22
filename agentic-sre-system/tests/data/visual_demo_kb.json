@@ -1,0 +1,222 @@
+{
+  "incidents": [
+    {
+      "id": "inc-001",
+      "alert": {
+        "id": "alert-001",
+        "source": "prometheus",
+        "severity": "critical",
+        "message": "HIGH CPU usage detected on web-server-01 - Database connections failing",
+        "timestamp": "2026-02-22T14:56:54.180748",
+        "metadata": {
+          "service": "web-api",
+          "instance": "web-server-01",
+          "namespace": "production"
+        },
+        "metrics": {
+          "cpu_usage": 95.2,
+          "memory_usage": 78.5,
+          "request_rate": 2500.0,
+          "db_connections": 98.0
+        },
+        "logs": [
+          "CRITICAL: Database connection pool exhausted!",
+          "WARNING: CPU usage above 90% for 5 minutes",
+          "ERROR: Failed to process request: No database connections available",
+          "INFO: Current active connections: 98/100"
+        ]
+      },
+      "root_cause": "Database connection pool exhaustion due to high traffic",
+      "confidence": 0.92,
+      "risk_score": 0.8,
+      "status": "resolved",
+      "created_at": "2026-02-22T14:56:54.183833",
+      "resolved_at": "2026-02-22T14:56:54.183848"
+    },
+    {
+      "id": "inc-001",
+      "alert": {
+        "id": "alert-001",
+        "source": "prometheus",
+        "severity": "critical",
+        "message": "HIGH CPU usage detected on web-server-01 - Database connections failing",
+        "timestamp": "2026-02-22T15:01:23.587379",
+        "metadata": {
+          "service": "web-api",
+          "instance": "web-server-01",
+          "namespace": "production"
+        },
+        "metrics": {
+          "cpu_usage": 95.2,
+          "memory_usage": 78.5,
+          "request_rate": 2500.0,
+          "db_connections": 98.0
+        },
+        "logs": [
+          "CRITICAL: Database connection pool exhausted!",
+          "WARNING: CPU usage above 90% for 5 minutes",
+          "ERROR: Failed to process request: No database connections available",
+          "INFO: Current active connections: 98/100"
+        ]
+      },
+      "root_cause": "Database connection pool exhaustion due to high traffic",
+      "confidence": 0.92,
+      "risk_score": 0.8,
+      "status": "resolved",
+      "created_at": "2026-02-22T15:01:23.587494",
+      "resolved_at": "2026-02-22T15:01:23.587509"
+    }
+  ],
+  "solutions": {
+    "inc-001": {
+      "recommended_actions": [
+        "[ACTION] Increase database connection pool size from 100 to 200",
+        "[ACTION] Restart affected API instances",
+        "[ACTION] Monitor system metrics for 10 minutes",
+        "[ACTION] Notify team of infrastructure scaling"
+      ],
+      "executed_actions": [
+        "[SUCCESS] Increased database connection pool size to 200",
+        "[SUCCESS] Restarted web-api instances (3/3 successful)",
+        "[SUCCESS] Monitored metrics - CPU down to 45%, DB connections 45/200",
+        "[SUCCESS] Sent team notification about scaling"
+      ],
+      "successful_actions": [],
+      "solution_summary": "[RESOLVED] Critical database connection pool exhaustion by scaling connections and restarting services",
+      "effectiveness": 1.0,
+      "lessons_learned": [
+        "Database connection pool sizing needs to account for traffic spikes",
+        "Monitoring connection pool usage can prevent critical incidents",
+        "Auto-scaling connection pools should be implemented"
+      ],
+      "tags": [
+        "prometheus",
+        "web-api",
+        "database",
+        "critical"
+      ]
+    }
+  },
+  "patterns": {
+    "high": {
+      "count": 2,
+      "solutions": [
+        {
+          "incident_id": "inc-001",
+          "solution": "[RESOLVED] Critical database connection pool exhaustion by scaling connections and restarting services",
+          "success": false
+        },
+        {
+          "incident_id": "inc-001",
+          "solution": "[RESOLVED] Critical database connection pool exhaustion by scaling connections and restarting services",
+          "success": false
+        }
+      ],
+      "avg_confidence": 0.0,
+      "success_rate": 0.0
+    },
+    "usage": {
+      "count": 2,
+      "solutions": [
+        {
+          "incident_id": "inc-001",
+          "solution": "[RESOLVED] Critical database connection pool exhaustion by scaling connections and restarting services",
+          "success": false
+        },
+        {
+          "incident_id": "inc-001",
+          "solution": "[RESOLVED] Critical database connection pool exhaustion by scaling connections and restarting services",
+          "success": false
+        }
+      ],
+      "avg_confidence": 0.0,
+      "success_rate": 0.0
+    },
+    "detected": {
+      "count": 2,
+      "solutions": [
+        {
+          "incident_id": "inc-001",
+          "solution": "[RESOLVED] Critical database connection pool exhaustion by scaling connections and restarting services",
+          "success": false
+        },
+        {
+          "incident_id": "inc-001",
+          "solution": "[RESOLVED] Critical database connection pool exhaustion by scaling connections and restarting services",
+          "success": false
+        }
+      ],
+      "avg_confidence": 0.0,
+      "success_rate": 0.0
+    },
+    "web-server-01": {
+      "count": 2,
+      "solutions": [
+        {
+          "incident_id": "inc-001",
+          "solution": "[RESOLVED] Critical database connection pool exhaustion by scaling connections and restarting services",
+          "success": false
+        },
+        {
+          "incident_id": "inc-001",
+          "solution": "[RESOLVED] Critical database connection pool exhaustion by scaling connections and restarting services",
+          "success": false
+        }
+      ],
+      "avg_confidence": 0.0,
+      "success_rate": 0.0
+    },
+    "database": {
+      "count": 2,
+      "solutions": [
+        {
+          "incident_id": "inc-001",
+          "solution": "[RESOLVED] Critical database connection pool exhaustion by scaling connections and restarting services",
+          "success": false
+        },
+        {
+          "incident_id": "inc-001",
+          "solution": "[RESOLVED] Critical database connection pool exhaustion by scaling connections and restarting services",
+          "success": false
+        }
+      ],
+      "avg_confidence": 0.0,
+      "success_rate": 0.0
+    },
+    "connections": {
+      "count": 2,
+      "solutions": [
+        {
+          "incident_id": "inc-001",
+          "solution": "[RESOLVED] Critical database connection pool exhaustion by scaling connections and restarting services",
+          "success": false
+        },
+        {
+          "incident_id": "inc-001",
+          "solution": "[RESOLVED] Critical database connection pool exhaustion by scaling connections and restarting services",
+          "success": false
+        }
+      ],
+      "avg_confidence": 0.0,
+      "success_rate": 0.0
+    },
+    "failing": {
+      "count": 2,
+      "solutions": [
+        {
+          "incident_id": "inc-001",
+          "solution": "[RESOLVED] Critical database connection pool exhaustion by scaling connections and restarting services",
+          "success": false
+        },
+        {
+          "incident_id": "inc-001",
+          "solution": "[RESOLVED] Critical database connection pool exhaustion by scaling connections and restarting services",
+          "success": false
+        }
+      ],
+      "avg_confidence": 0.0,
+      "success_rate": 0.0
+    }
+  },
+  "last_updated": "2026-02-22T15:01:23.587528"
+}
